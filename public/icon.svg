@@ -1,0 +1,21 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @media (prefers-color-scheme: light) {
+      .background { fill: #0a0a0a; }
+      .foreground { fill: white; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .background { fill: white; }
+      .foreground { fill: #0a0a0a; }
+    }
+  </style>
+  <rect class="background" width="180" height="180" rx="37" />
+  <!-- Clock circle -->
+  <circle class="foreground" cx="90" cy="90" r="50" fill="none" stroke="currentColor" stroke-width="8" style="stroke: white"/>
+  <!-- Hour hand -->
+  <line x1="90" y1="90" x2="90" y2="60" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <!-- Minute hand -->
+  <line x1="90" y1="90" x2="115" y2="90" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <!-- Center dot -->
+  <circle cx="90" cy="90" r="6" fill="white"/>
+</svg>
